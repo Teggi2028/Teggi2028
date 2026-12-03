@@ -1,6 +1,6 @@
 ### Xin chào 👋
 
-Mình là sinh viên CNTT, thích làm game và các công cụ nhỏ cho bản thân. Phần lớn dự án mình làm cùng AI coding tool.
+Mình là sinh viên CNTT, thích làm game và các công cụ nhỏ cho bản thân.
 
 **Game**
 
@@ -9,4 +9,5 @@ Mình là sinh viên CNTT, thích làm game và các công cụ nhỏ cho bản 
 
 **Khác**
 
+- [FocusFlow](https://github.com/STAR-group-PTIT/Study_Matching_Project): web app học tập Pomodoro + phòng học chung qua video (dự án nhóm). [Xem demo](https://study-matching-project.vercel.app)
 - [ClothShop AI Try-On](https://github.com/Teggi2028/ClothShop-AITryOn): website thời trang có phòng thử đồ bằng camera (đồ án)
